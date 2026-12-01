@@ -6,6 +6,7 @@
   "scripts": {
     "start": "node server.js",
     "dev": "node server.js",
+    "build": "esbuild analytics.js --bundle --minify --format=iife --outfile=analytics.bundle.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -21,7 +22,11 @@
   },
   "homepage": "https://github.com/shahadat-100/portfolio_shahadat#readme",
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "cors": "^2.8.6",
     "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
   }
 }
